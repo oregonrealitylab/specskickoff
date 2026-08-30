@@ -1,0 +1,27 @@
+- !<AssetImportMetadata/db46bbaa-d3d1-4439-b0e0-d3e60608b0c9>
+  ImportedAssetIds:
+    AnimatedTexture: !<reference> 13aebba3-4f68-47f9-b09a-fd85c929e1e6
+  ImporterName: GifImporter
+  PrimaryAsset: !<reference> 13aebba3-4f68-47f9-b09a-fd85c929e1e6
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    AnimatedTexture: !<own> 5fe5352b-341e-46e3-bbe0-cdf34a67ecc0
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AnimatedTextureData/5fe5352b-341e-46e3-bbe0-cdf34a67ecc0>
+  AutoPlay: true
+  Reversed: false
+  PingPong: false
+  CurrentSequence: ""
+  KeyFramesData:
+    default:
+      - time: 0.000000
+        value: 0
+      - time: 2.200000
+        value: 22

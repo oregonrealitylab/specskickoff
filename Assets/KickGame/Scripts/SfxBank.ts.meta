@@ -1,0 +1,97 @@
+- !<AssetImportMetadata/f350cd9e-104c-4c80-b32a-ed4614342810>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 1fa5e324-226a-40a9-9af8-8410a0ccc244
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 1fa5e324-226a-40a9-9af8-8410a0ccc244
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 65651021-8400-4715-b1be-180a8ab5a9a3
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/65651021-8400-4715-b1be-180a8ab5a9a3>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  ComponentUid: 6580db67-91b1-4430-a943-0e12c4befddb
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    altButtonPress: false
+    ambienceFadeInSeconds: false
+    ambienceFadeOutSeconds: false
+    ambienceVolume: false
+    buttonHover: false
+    buttonPress: false
+    kick: false
+    kickAmbience: false
+    kickFail: false
+    kickImpact: false
+    kickSuccess: false
+    masterVolume: false
+    music: false
+    musicVolume: false
+    preKick: false
+    welcomeVo: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - buttonHover: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      buttonPress: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      altButtonPress: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      preKick: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      kickAmbience: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      kick: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      kickImpact: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      kickSuccess: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      kickFail: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      music: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      welcomeVo: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      masterVolume: !<float> 1.000000
+      musicVolume: 0.350000
+      ambienceVolume: 0.500000
+      ambienceFadeInSeconds: !<float> 3.000000
+      ambienceFadeOutSeconds: 1.500000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"label", "label":"<b>UI</b>"}'
+    - '// @input Asset.AudioTrackAsset buttonHover {"hint":"Plays when a pointer/hand starts hovering any button."}'
+    - '// @input Asset.AudioTrackAsset buttonPress {"hint":"Press sound for the buttons that commit to something: Start, Field Goal, Punt."}'
+    - '// @input Asset.AudioTrackAsset altButtonPress {"hint":"Press sound for every other button: navigation, settings, home, back."}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"label", "label":"<b>Gameplay</b>"}'
+    - '// @input Asset.AudioTrackAsset preKick {"hint":"Plays once per session, the first time the ball is set and the Ready panel appears."}'
+    - '// @input Asset.AudioTrackAsset kickAmbience {"hint":"Crowd/field ambience. Loops for the whole round, from picking a mode until the main menu."}'
+    - '// @input Asset.AudioTrackAsset kick {"hint":"Commentary called as the kick goes. Plays together with the impact below."}'
+    - '// @input Asset.AudioTrackAsset kickImpact {"hint":"The thump of foot meeting ball. Plays the instant a kick registers."}'
+    - '// @input Asset.AudioTrackAsset kickSuccess {"hint":"Plays when the kick is good."}'
+    - '// @input Asset.AudioTrackAsset kickFail {"hint":"Plays when the kick is short or wide."}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"label", "label":"<b>Bed</b>"}'
+    - '// @input Asset.AudioTrackAsset music {"hint":"Background music. Loops for the whole session."}'
+    - '// @input Asset.AudioTrackAsset welcomeVo {"hint":"Spoken welcome, played once on the splash screen."}'
+    - '// @ui {"widget":"separator"}'
+    - "// @input float masterVolume = 1 {\"hint\":\"Master volume applied on top of each slot's own level.\", \"widget\":\"slider\", \"min\":0, \"max\":1, \"step\":0.05}"
+    - '// @input float musicVolume = 0.35 {"widget":"slider", "min":0, "max":1, "step":0.05}'
+    - '// @input float ambienceVolume = 0.5 {"widget":"slider", "min":0, "max":1, "step":0.05}'
+    - '// @input float ambienceFadeInSeconds = 3 {"hint":"Seconds the crowd takes to swell in when a mode is picked.", "widget":"slider", "min":0, "max":10, "step":0.25}'
+    - '// @input float ambienceFadeOutSeconds = 1.5 {"hint":"Seconds the crowd takes to die away when returning to the main menu.", "widget":"slider", "min":0, "max":10, "step":0.25}'

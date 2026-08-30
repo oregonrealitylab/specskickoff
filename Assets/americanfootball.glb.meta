@@ -1,0 +1,255 @@
+- !<AssetImportMetadata/a6bf9ca5-ee69-4c62-a52a-7d661ae67585>
+  ImportedAssetIds:
+    .hidden/AmericanFb: !<reference> d7baf743-9dc7-43b3-aa47-63b558462fff
+    01e6029a1f5f5e2c: !<reference> 6bde942b-5a44-4741-8b9e-215748f054bc
+    0c2419370d24e1c4: !<reference> da22972b-97ad-4a12-bce1-3809c7d5f87d
+    26ba073d67b9d0dd: !<reference> ac04b8b5-e75c-43d8-9057-6b67bb0ecda9
+    2bea4db8750f3839: !<reference> 836273f4-5bde-45fc-a976-e20787ee65bf
+    30eb9c0b9f490ca4: !<reference> 3d5edbc9-534c-441a-9699-520532776634
+    3ee34f467cbedebd: !<reference> 4195dee0-a971-4738-b39f-cd8842e087fb
+    49d6f76428780a18: !<reference> 41cc93d1-4f47-4b57-80d1-858e138b548d
+    88ab437fd121cc69: !<reference> c7896c3c-b42a-48a3-83da-8a88bfe7438e
+    Materials/AmericanFb: !<reference> 6b03fdc9-177f-4761-9523-4b728b104691
+    Materials/AmericanFb|AmericanFb|GraphPassInfo: !<reference> cd155fe0-4de4-49f6-b6aa-c29453ee04d7
+    Meshes/Plane.001_AmericanFb_0: !<reference> 639a7f24-81e8-4b2c-b950-bb587e5bad31
+    Meshes/Sphere_AmericanFb_0: !<reference> e1fb9743-8079-4e81-904d-a67ddcf4537d
+    Scene: !<reference> 48fa728c-7f02-4205-a5d9-b67b7f6029d2
+    Textures/texture: !<reference> 25507548-f68c-47ff-a767-78d27b37d52b
+    Textures/texture1: !<reference> 7397d0e5-d282-49f2-a385-3fbde33b33fd
+    Textures/texture2: !<reference> a43f7997-7b98-46de-9eb7-d73dfcdf0ee6
+    b860cd817c4faf02: !<reference> 5f1a3ee0-6c4a-420f-9a66-211fd61edeac
+    bd497392741f87fd: !<reference> 38f05723-63b6-4803-8852-27a9617594f2
+    c78c3b22371ea54a: !<reference> 0add392a-cc4f-4c51-8fca-8c888c4bb5ac
+    cce1ca3a9900425b: !<reference> 5e7ba25a-237d-41b9-912b-7f08faab45c6
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 48fa728c-7f02-4205-a5d9-b67b7f6029d2
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 875f81aa-a780-4a10-a445-eaad4c43644a
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+      Performance Compression: !<PerformanceCompressionSettings>
+        Level: Medium
+        Mipmap: false
+    ExtensionMappings:
+      mesh: None Compression
+      jpg: Performance Compression
+      png: Performance Compression
+    Overrides:
+      {}
+- !<SceneObject/0add392a-cc4f-4c51-7035-737773b44a53>
+  PrefabRemaps:
+    []
+  Name: RootNode
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 836273f4-5bde-45fc-5689-1df878119a40
+    - !<own> 41cc93d1-4f47-4b57-7f2e-7a71ec74ab72
+  Components:
+    []
+- !<SceneObject/38f05723-63b6-4803-77ad-d8569e8a6b0d>
+  PrefabRemaps:
+    []
+  Name: Sketchfab_Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> da22972b-97ad-4a12-431e-c7f6382a0782
+  Components:
+    []
+- !<SceneObject/3d5edbc9-534c-441a-6966-adfacd8899cb>
+  PrefabRemaps:
+    []
+  Name: Plane.001_AmericanFb_0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 5e7ba25a-237d-41b9-6ed4-80f70554ba39
+- !<RenderMeshVisual/4195dee0-a971-4738-4c60-3277bd1f7804>
+  PrefabRemaps:
+    []
+  Name: Sphere_AmericanFb_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 6b03fdc9-177f-4761-9523-4b728b104691
+  Mesh: !<reference> e1fb9743-8079-4e81-904d-a67ddcf4537d
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/41cc93d1-4f47-4b57-7f2e-7a71ec74ab72>
+  PrefabRemaps:
+    []
+  Name: Sphere
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: -90.000015, y: 0.000000, z: -90.000000}
+    Scale: {x: 55.330830, y: 55.330830, z: 55.330830}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 5f1a3ee0-6c4a-420f-6599-dee029e12153
+  Components:
+    []
+- !<RenderMeshVisual/5e7ba25a-237d-41b9-6ed4-80f70554ba39>
+  PrefabRemaps:
+    []
+  Name: Plane.001_AmericanFb_0
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 6b03fdc9-177f-4761-9523-4b728b104691
+  Mesh: !<reference> 639a7f24-81e8-4b2c-b950-bb587e5bad31
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/5f1a3ee0-6c4a-420f-6599-dee029e12153>
+  PrefabRemaps:
+    []
+  Name: Sphere_AmericanFb_0
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 4195dee0-a971-4738-4c60-3277bd1f7804
+- !<SceneObject/6bde942b-5a44-4741-7461-dea8b70fab43>
+  PrefabRemaps:
+    []
+  Name: AmFootballBall.fbx
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 90.000000, y: -0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0add392a-cc4f-4c51-7035-737773b44a53
+  Components:
+    []
+- !<SceneObject/836273f4-5bde-45fc-5689-1df878119a40>
+  PrefabRemaps:
+    []
+  Name: Plane.001
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 55.330830, y: 55.330830, z: 55.330830}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 3d5edbc9-534c-441a-6966-adfacd8899cb
+  Components:
+    []
+- !<ObjectPrefabAssetData/875f81aa-a780-4a10-a445-eaad4c43644a>
+  Prototype: !<ObjectOwner/1e87384d-14bc-4474-8f04-10274d8eee5a>
+    PackagePath: ""
+    objects:
+      - !<own> ac04b8b5-e75c-43d8-6fa8-949844f13256
+- !<SceneObject/ac04b8b5-e75c-43d8-6fa8-949844f13256>
+  PrefabRemaps:
+    []
+  Name: americanfootball
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c7896c3c-b42a-48a3-7c25-75774018bc71
+  Components:
+    []
+- !<SceneObject/c7896c3c-b42a-48a3-7c25-75774018bc71>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 38f05723-63b6-4803-77ad-d8569e8a6b0d
+  Components:
+    []
+- !<SceneObject/da22972b-97ad-4a12-431e-c7f6382a0782>
+  PrefabRemaps:
+    []
+  Name: Sketchfab_model
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: -90.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 6bde942b-5a44-4741-7461-dea8b70fab43
+  Components:
+    []

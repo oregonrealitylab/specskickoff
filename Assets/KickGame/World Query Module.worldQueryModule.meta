@@ -1,0 +1,16 @@
+- !<AssetImportMetadata/cbacace0-b3e6-4143-ab73-b5e559626b8d>
+  ImportedAssetIds:
+    WorldQueryModule: !<reference> eebbfc99-a587-4415-91cd-78114c00e3d4
+  ImporterName: WorldQueryModuleImporter
+  PrimaryAsset: !<reference> eebbfc99-a587-4415-91cd-78114c00e3d4
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

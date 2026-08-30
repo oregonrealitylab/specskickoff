@@ -1,0 +1,215 @@
+- !<AssetImportMetadata/8450f4a0-d4f5-4a1e-aac8-ec79e3eb0e24>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> ad0042b8-f636-4aff-927d-98706418e462
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> ad0042b8-f636-4aff-927d-98706418e462
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 6e68e8d3-5c7f-4fa9-b700-0fec488d76c2
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/6e68e8d3-5c7f-4fa9-b700-0fec488d76c2>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  ComponentUid: 3d450da3-408f-4eb2-a26d-3c90324cc38b
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    aboutImages: false
+    aimAssist: false
+    aimAssistMaxDeg: false
+    backIconTexture: false
+    ballGlowScale: false
+    ballPrefab: false
+    ballScale: false
+    cameraPowerScale: false
+    debugAutoKick: false
+    debugAutoPlay: false
+    debugKickAngle: false
+    debugKickSpeed: false
+    debugKickYawDeg: false
+    debugStepSeconds: false
+    debugStopAtPlacement: false
+    decalMaterial: false
+    difficultyButtonWidthCm: false
+    fieldGoalImage: false
+    font: false
+    footPower: false
+    footTracking: false
+    goalDistanceCm: false
+    goalScale: false
+    groundLogo: false
+    groundLogoFadeSeconds: false
+    groundLogoSizeCm: false
+    homeButtonSizeCm: false
+    homeIconTexture: false
+    midButtonTextSize: false
+    midButtonTexture: false
+    midButtonWidthCm: false
+    numberFont: false
+    panelTexture: false
+    postMaterial: false
+    postMesh: false
+    primaryButtonTextSize: false
+    primaryButtonWidthCm: false
+    puntImage: false
+    quadMaterial: false
+    quadMesh: false
+    readyImage: false
+    settingsButtonTextSize: false
+    settingsIconTexture: false
+    sfx: false
+    splashImage: false
+    splashPanelTexture: false
+    squareButtonTextSize: false
+    squareButtonTexture: false
+    squareButtonWidthCm: false
+    trailController: false
+    trailFollower: false
+    trophyIconTexture: false
+    worldQueryModule: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - worldQueryModule: !<reference.Asset> 00000000-0000-0000-0000-000000000000
+      ballPrefab: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+      postMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      quadMesh: !<reference.RenderMesh> 00000000-0000-0000-0000-000000000000
+      quadMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      font: !<reference.Font> 00000000-0000-0000-0000-000000000000
+      numberFont: !<reference.Font> 00000000-0000-0000-0000-000000000000
+      postMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      sfx: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      footTracking: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      trailController: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      trailFollower: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      panelTexture: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      splashPanelTexture: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      midButtonTexture: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      squareButtonTexture: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      homeIconTexture: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      settingsIconTexture: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      backIconTexture: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      trophyIconTexture: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      groundLogo: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      decalMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      groundLogoSizeCm: !<float> 150.000000
+      groundLogoFadeSeconds: !<float> 2.000000
+      primaryButtonWidthCm: !<float> 16.000000
+      midButtonWidthCm: 14.500000
+      squareButtonWidthCm: !<float> 14.000000
+      difficultyButtonWidthCm: 7.050000
+      homeButtonSizeCm: 5.400000
+      aboutImages: !<reference.Texture[]>
+        []
+      splashImage: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      fieldGoalImage: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      puntImage: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      readyImage: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      goalDistanceCm: !<float> 1000.000000
+      goalScale: !<float> 1.000000
+      ballScale: 0.280000
+      ballGlowScale: !<float> 1.000000
+      footPower: 1.350000
+      cameraPowerScale: !<float> 1.000000
+      primaryButtonTextSize: !<float> 60.000000
+      midButtonTextSize: !<float> 40.000000
+      squareButtonTextSize: !<float> 36.000000
+      settingsButtonTextSize: !<float> 30.000000
+      aimAssist: 0.400000
+      aimAssistMaxDeg: !<float> 5.000000
+      debugAutoPlay: false
+      debugStepSeconds: 2.500000
+      debugStopAtPlacement: false
+      debugAutoKick: true
+      debugKickSpeed: !<float> 1500.000000
+      debugKickAngle: !<float> 40.000000
+      debugKickYawDeg: !<float> 0.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"label", "label":"<b>Required assets</b>"}'
+    - '// @input Asset.Asset worldQueryModule {"hint":"World Query Module asset, used for surface placement on device."}'
+    - '// @input Asset.ObjectPrefab ballPrefab {"hint":"The football GLB, as an Object Prefab."}'
+    - '// @input Asset.RenderMesh postMesh {"hint":"Unit cylinder mesh — cloned for every goal post."}'
+    - '// @input Asset.RenderMesh quadMesh {"hint":"Unit plane mesh — cloned for every panel, button plate and image."}'
+    - '// @input Asset.Material quadMaterial {"hint":"Alpha-blended unlit material for the UI art. A clone carries each texture."}'
+    - '// @input Asset.Font font {"hint":"Typeface for every string in the experience."}'
+    - '// @input Asset.Font numberFont {"hint":"Display face for the jersey number on the sign-in panel."}'
+    - '// @input Asset.Material postMaterial {"hint":"Base material. A tinted clone is applied to each goal post."}'
+    - '// @input AssignableType_1 sfx {"hint":"Audio slots for the whole experience."}'
+    - '// @input Component.ScriptComponent footTracking {"hint":"The Foot Tracking component. Leave empty to run camera-only."}'
+    - '// @input Component.ScriptComponent trailController {"hint":"Trail Effect controller. Draws the ribbon behind a kicked ball."}'
+    - "// @input SceneObject trailFollower {\"hint\":\"Object the trail's reference points hang off. Driven to follow the ball.\"}"
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"label", "label":"<b>UI artwork</b>"}'
+    - '// @input Asset.Texture panelTexture {"hint":"3:4 backdrop behind every panel except the main menu."}'
+    - '// @input Asset.Texture splashPanelTexture {"hint":"3:4 artwork for the main menu, which carries no header or image of its own."}'
+    - '// @input Asset.Texture midButtonTexture {"hint":"Half-width plate, for buttons that sit side by side."}'
+    - '// @input Asset.Texture squareButtonTexture {"hint":"Squarer plate behind the Field Goal and Punt buttons."}'
+    - "// @input Asset.Texture homeIconTexture {\"hint\":\"Icon on the home button in every panel's corner.\"}"
+    - '// @input Asset.Texture settingsIconTexture {"hint":"Cog icon for the settings shortcut on the results panel."}'
+    - '// @input Asset.Texture backIconTexture {"hint":"Arrow icon for stepping back out of settings to where you came from."}'
+    - '// @input Asset.Texture trophyIconTexture {"hint":"Trophy icon for the leaderboard button, under Settings on the main menu."}'
+    - '// @input Asset.Texture groundLogo {"hint":"Logo laid flat on the surface the ball is teed up on."}'
+    - '// @input Asset.Material decalMaterial {"hint":"Alpha-blended, depth-tested material for the ground logo."}'
+    - '// @input float groundLogoSizeCm = 150 {"hint":"Width of the logo the ball is teed up on, in cm. Also sizes the aiming marker."}'
+    - '// @input float groundLogoFadeSeconds = 2 {"hint":"Seconds the placed logo takes to fade from faint to full after placement.", "widget":"slider", "min":0, "max":5, "step":0.1}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"label", "label":"<b>Button sizes (cm)</b>"}'
+    - '// @input float primaryButtonWidthCm = 16 {"hint":"Width of the lone main action on a panel: Start before a kick, Try Again after one.", "widget":"slider", "min":6, "max":30, "step":0.5}'
+    - '// @input float midButtonWidthCm = 14.5 {"hint":"Width of half-width buttons: the main menu pair and the settings controls.", "widget":"slider", "min":6, "max":20, "step":0.5}'
+    - '// @input float squareButtonWidthCm = 14 {"hint":"Width of the square mode plates: Field Goal, Punt.", "widget":"slider", "min":6, "max":20, "step":0.5}'
+    - '// @input float difficultyButtonWidthCm = 7.05 {"hint":"Width of the three difficulty plates, which sit in a row and need to stay narrow.", "widget":"slider", "min":4, "max":16, "step":0.25}'
+    - "// @input float homeButtonSizeCm = 4.05 {\"hint\":\"Size of the home button in every panel's corner.\", \"widget\":\"slider\", \"min\":2, \"max\":12, \"step\":0.15}"
+    - '// @input Asset.Texture[] aboutImages {"hint":"Images for the About Joyshed carousel. Add as many as you like; Next cycles them forever."}'
+    - '// @input Asset.Texture splashImage {"hint":"Hero image on the splash panel."}'
+    - '// @input Asset.Texture fieldGoalImage {"hint":"Image on the Field Goal mode button."}'
+    - '// @input Asset.Texture puntImage {"hint":"Image on the Punt mode button."}'
+    - '// @input Asset.Texture readyImage {"hint":"Image on the pre-kick Ready panel."}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"label", "label":"<b>Tuning</b>"}'
+    - '// @input float goalDistanceCm = 1000 {"hint":"Distance from the tee to the uprights, in cm."}'
+    - '// @input float goalScale = 1 {"hint":"Scales the uprights off regulation size. Shrink this to play indoors.", "widget":"slider", "min":0.2, "max":1.5, "step":0.05}'
+    - '// @input float ballScale = 0.28 {"hint":"World scale applied to the football so it measures ~28cm nose to nose."}'
+    - '// @input float ballGlowScale = 1 {"hint":"Size of the pulsing halo around the ball, relative to the ball itself.", "widget":"slider", "min":0.5, "max":3, "step":0.05}'
+    - '// @input float footPower = 1.35 {"hint":"Ball exit speed as a multiple of foot speed at contact.", "widget":"slider", "min":0.5, "max":3, "step":0.05}'
+    - '// @input float cameraPowerScale = 1 {"hint":"Scales the auto-calibrated kick strength. 1 is tuned so a gentle step-and-lean clears the bar.", "widget":"slider", "min":0.4, "max":2.5, "step":0.05}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"label", "label":"<b>Button label sizes</b>"}'
+    - '// @input float primaryButtonTextSize = 60 {"hint":"Label size on the lone main action: Start, Try Again.", "widget":"slider", "min":12, "max":90, "step":1}'
+    - '// @input float midButtonTextSize = 40 {"hint":"Label size on half-width buttons: the main menu pair.", "widget":"slider", "min":12, "max":90, "step":1}'
+    - '// @input float squareButtonTextSize = 36 {"hint":"Label size on the square mode plates: Field Goal, Punt.", "widget":"slider", "min":12, "max":90, "step":1}'
+    - '// @input float settingsButtonTextSize = 30 {"hint":"Label size on the settings controls, which sit on narrower plates.", "widget":"slider", "min":12, "max":90, "step":1}'
+    - '// @ui {"widget":"separator"}'
+    - "// @input float aimAssist = 0.4 {\"hint\":\"How far a kick's aim is bent toward the uprights. 0 disables the assist entirely.\", \"widget\":\"slider\", \"min\":0, \"max\":1, \"step\":0.05}"
+    - '// @input float aimAssistMaxDeg = 5 {"hint":"Ceiling on the aim assist, in degrees. Keep low so plainly wide kicks stay wide.", "widget":"slider", "min":0, "max":20, "step":0.5}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"label", "label":"<b>Debug harness</b>"}'
+    - '// @input bool debugAutoPlay {"hint":"Editor only: walks the whole flow unattended so every screen is reachable without hands."}'
+    - '// @input float debugStepSeconds = 2.5 {"hint":"Seconds to hold on each screen during auto-play."}'
+    - '// @input bool debugStopAtPlacement {"hint":"Editor only: stop auto-play on the surface-placement step so the reticle can be inspected."}'
+    - '// @input bool debugAutoKick = true {"hint":"Editor only: fire a scripted kick at the end of auto-play. Off leaves the ball on the tee."}'
+    - '// @input float debugKickSpeed = 1500 {"hint":"Exit speed of the scripted debug kick, in cm/s."}'
+    - '// @input float debugKickAngle = 40 {"hint":"Launch angle of the scripted debug kick, in degrees.", "widget":"slider", "min":10, "max":70, "step":1}'
+    - "// @input float debugKickYawDeg {\"hint\":\"Sideways aim of the scripted debug kick, in degrees. Positive swings toward the kicker's left.\", \"widget\":\"slider\", \"min\":-45, \"max\":45, \"step\":1}"
